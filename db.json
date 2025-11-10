@@ -1,0 +1,35 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. A",
+      "specialty": "Cardiology"
+    },
+    {
+      "id": 2,
+      "name": "Dr. B",
+      "specialty": "Dermatology"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patient": "John Doe",
+      "doctorId": 1,
+      "notes": "Initial consultation",
+      "status": "failed"
+    },
+    {
+      "id": 2,
+      "patient": "Jane Doe",
+      "doctorId": 2,
+      "notes": "Follow-up visit",
+      "status": "confirmed"
+    },
+    {
+      "status": "confirmed",
+      "id": 3
+    }
+  ],
+  "drafts": []
+}
